@@ -1,8 +1,0 @@
-prefix=/home/mowen/2_Gazebo_simulation/devel
-
-Name: mowen2
-Description: Description of mowen2
-Version: 1.0.0
-Cflags: 
-Libs: -L${prefix}/lib 
-Requires: 
