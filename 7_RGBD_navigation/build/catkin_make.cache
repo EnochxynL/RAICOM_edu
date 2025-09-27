@@ -1,0 +1,2 @@
+nav_demo
+-DCATKIN_DEVEL_PREFIX=/home/mowen/7_RGBD_navigation/devel -DCMAKE_INSTALL_PREFIX=/home/mowen/7_RGBD_navigation/install -G Unix Makefiles

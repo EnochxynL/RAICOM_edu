@@ -1,0 +1,2 @@
+robot_vision
+-DCATKIN_DEVEL_PREFIX=/home/mowen/5_face_detector/devel -DCMAKE_INSTALL_PREFIX=/home/mowen/5_face_detector/install -G Unix Makefiles

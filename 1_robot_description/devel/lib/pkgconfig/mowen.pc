@@ -1,0 +1,8 @@
+prefix=/home/mowen/1_robot_description/devel
+
+Name: mowen
+Description: Description of mowen
+Version: 1.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

@@ -1,0 +1,2 @@
+laser_scan_matcher
+-DCATKIN_DEVEL_PREFIX=/home/mowen/6_RGBD_slam/devel -DCMAKE_INSTALL_PREFIX=/home/mowen/6_RGBD_slam/install -G Unix Makefiles

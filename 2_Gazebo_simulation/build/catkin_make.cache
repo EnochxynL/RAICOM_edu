@@ -1,0 +1,2 @@
+robot_description/mowen:robot_description/mowen2:robot_description/simulation/mbot_description:robot_description/simulation/mbot_gazebo
+-DCATKIN_DEVEL_PREFIX=/home/mowen/2_Gazebo_simulation/devel -DCMAKE_INSTALL_PREFIX=/home/mowen/2_Gazebo_simulation/install -G Unix Makefiles

@@ -1,0 +1,2 @@
+line_follow/yahboomcar_linefollw
+-DCATKIN_DEVEL_PREFIX=/home/mowen/9_line_follow/devel -DCMAKE_INSTALL_PREFIX=/home/mowen/9_line_follow/install -G Unix Makefiles

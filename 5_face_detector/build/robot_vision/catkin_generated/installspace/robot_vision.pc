@@ -1,0 +1,8 @@
+prefix=/home/mowen/5_face_detector/install
+
+Name: robot_vision
+Description: Description of robot_vision
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

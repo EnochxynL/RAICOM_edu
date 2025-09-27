@@ -1,0 +1,8 @@
+prefix=/home/mowen/9_line_follow/install
+
+Name: yahboomcar_linefollw
+Description: Description of yahboomcar_linefollw
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib 
+Requires: 

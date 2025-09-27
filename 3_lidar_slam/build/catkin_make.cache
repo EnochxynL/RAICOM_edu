@@ -1,0 +1,2 @@
+laser_scan_matcher
+-DCATKIN_DEVEL_PREFIX=/home/mowen/3_lidar_slam/devel -DCMAKE_INSTALL_PREFIX=/home/mowen/3_lidar_slam/install -G Unix Makefiles
