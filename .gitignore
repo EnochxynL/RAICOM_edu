@@ -1,0 +1,5 @@
+**/build
+**/devel
+**/src/CMakeLists.txt
+
+# git config core.autocrlf input
